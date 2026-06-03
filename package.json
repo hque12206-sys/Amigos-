@@ -1,0 +1,19 @@
+{
+  "name": "amigos-sonarcloud-demo",
+  "version": "1.0.0",
+  "description": "JavaScript code review automation demo with ESLint, Prettier, Vitest, GitHub Actions, and SonarCloud.",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint src tests --max-warnings=0",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitest/coverage-v8": "^4.1.8",
+    "eslint": "^10.4.1",
+    "prettier": "^3.8.3",
+    "vitest": "^4.1.8"
+  }
+}
